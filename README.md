@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project analyzes gene expression patterns across five cancer types using Python, Pandas, NumPy, and Matplotlib. The goal is to identify differences in gene expression, explore cancer-specific patterns, and visualize the results through multiple statistical and graphical analyses. The original dataset is not included in this repository because it exceeds GitHub's file size limits.
+This project analyzes gene expression patterns across five cancer types using Python, Pandas, NumPy, and Matplotlib. The goal is to identify differences in gene expression, explore cancer-specific patterns, and visualize the results through multiple statistical and graphical analyses.
 
 ## Dataset
 
@@ -18,6 +18,7 @@ The dataset contains:
   - KIRC (Kidney Renal Clear Cell Carcinoma)
 
 Each row represents a sample, and each column represents a gene expression value.
+Note: The original dataset is not included in this repository because it exceeds GitHub's file size limits.
 
 ## Technologies Used
 
@@ -31,10 +32,6 @@ Each row represents a sample, and each column represents a gene expression value
 
 ```text
 Gene_Expression_Analysis_Project/
-│
-├── data/
-│   ├── data.csv
-│   └── labels.csv
 │
 ├── figures/
 │   ├── top_variable_genes.png
